@@ -15,7 +15,7 @@ function addTask() {
     li.className = "list-group-item d-flex justify-content-between align-items-center";
     li.innerHTML = `
     <span>${text}</span>
-    <div>
+    <div class="btn-group">
     <button class="btn btn-warning btn-sm me-2 " onclick="editTask(this)">Edit</button>
     <button class="btn btn-success btn-sm me-2 " onclick="toggleTask(this)">Done</button>
     <button class="btn btn-danger btn-sm " onclick="deleteTask(this)">Delete</button>

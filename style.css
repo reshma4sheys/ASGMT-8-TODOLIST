@@ -1,10 +1,35 @@
+body{
+    background: #f1f3f6;
+    min-height: 100vh;
+}
 .completed{
     text-decoration: line-through;
     color: rgb(212, 10, 10);
+    opacity: 0.6;
+     transition: 0.3s;
 }
 
 .container
 {
-    background-color: gray;
-    padding: 20px;
+    background:white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0.0.1);
+}
+h2{
+    font-weight: 600;
+}
+.list-group-item
+{
+border-radius: 8px;
+margin-bottom: 10px;
+}
+
+.btn-group .btn{
+    margin-left: 5px;
+}
+
+.list-group-item:hover{
+    background-color: #c9bac1;
+    transition: 0.3s;
 }
